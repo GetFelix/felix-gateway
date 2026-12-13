@@ -915,7 +915,9 @@ async fn members_are_listed_watched_and_expire() {
     let expires_in = change["expires_in_ms"]
         .as_u64()
         .expect("member entries expire");
-    assert!((1..=2000).contains(&expires_in), "{change}");
+    // A Raft broker rounds the expiry up to the next millisecond, so the
+    // remaining time can read one millisecond over the TTL.
+    assert!((1..=2001).contains(&expires_in), "{change}");
 
     member
         .send(json!({"type": "cache_delete", "cache": "members", "key": key}))

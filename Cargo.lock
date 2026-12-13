@@ -393,9 +393,9 @@ dependencies = [
 
 [[package]]
 name = "felix-client"
-version = "0.7.3"
+version = "0.8.0-preview.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "900b3bc30322f9f8edeacb42f5e4d2233db4f9c8f2dd2881a1928ddbd92cb1b7"
+checksum = "237ee87c6730932e439615276330d1db17e73799d2761ada6084d44ce74a9022"
 dependencies = [
  "ahash",
  "anyhow",
@@ -443,9 +443,9 @@ dependencies = [
 
 [[package]]
 name = "felix-transport"
-version = "0.7.3"
+version = "0.8.0-preview.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "83fac051f7b6f38de810584d638f0a371e356a24e92185d0bfce36a66e019eb5"
+checksum = "48ef6ce2778ca96b1d025b4a7fc406296c8ef0da04a38b7433cc6e72b66bfd57"
 dependencies = [
  "anyhow",
  "libc",
@@ -459,9 +459,9 @@ dependencies = [
 
 [[package]]
 name = "felix-wire"
-version = "0.7.3"
+version = "0.8.0-preview.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e755a63d9e96b5e0c7d5dbde9143b21a24c6cd4ce8884fc1f014e9e00187edd5"
+checksum = "2dfd418756ae544917be0dc3b67d76be4c5cb30a8819e2c01b14c165a111cc07"
 dependencies = [
  "base64 0.23.1",
  "bytes",
@@ -601,9 +601,9 @@ dependencies = [
 
 [[package]]
 name = "granit-parser"
-version = "2.1.0"
+version = "2.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "05f05586d4d4df3d47123207826c40b252728b438a1a07bad3c01ee6bea401df"
+checksum = "9bd04d0d9c7079b416b458d2317aea4aa964c81938cb7c20f559758c4f422dc8"
 dependencies = [
  "arraydeque",
  "smallvec",
@@ -1488,9 +1488,9 @@ dependencies = [
 
 [[package]]
 name = "serde-saphyr"
-version = "2.0.0"
+version = "2.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a253edfdea34032da21af84e16fcc94f4c7a6ba237f9f3bc2dbf43cea8535c44"
+checksum = "969cde0349344dbbf58b5f9badbfb8f806db13969364eb8007c057ef687007d9"
 dependencies = [
  "annotate-snippets",
  "encoding_rs_io",
