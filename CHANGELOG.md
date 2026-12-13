@@ -11,6 +11,11 @@ release notes the Felix version it was tested against.
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-13
+
+### Changed
+- Built on and tested against Felix 0.8.0-preview.3: felix-client and felix-wire 0.8.0-preview.3, and the dev stack runs the 0.8.0-preview.3 images. A 0.8 client and a 0.7 broker refuse each other at the handshake, so this release needs Felix 0.8 brokers and a 0.8 control plane. The browser protocol and the scope file format are unchanged.
+
 ## [0.10.1] - 2026-11-19
 
 ### Changed
