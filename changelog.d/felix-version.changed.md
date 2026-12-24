@@ -1,1 +1,0 @@
-- Built on and tested against Felix 0.8.1: felix-client and felix-wire 0.8.1, and the dev stack runs the 0.8.1 images.
