@@ -11,6 +11,14 @@ release notes the Felix version it was tested against.
 
 ## [Unreleased]
 
+## [0.11.1] - 2026-12-24
+
+### Changed
+- Built on and tested against Felix 0.8.1: felix-client and felix-wire 0.8.1, and the dev stack runs the 0.8.1 images.
+
+### Fixed
+- A subscribe from an offset delivers a stream's history from Felix 0.8.0 and 0.8.1 brokers again (#89). 0.11.0 is built on a preview of the Felix 0.8 client: with these brokers it accepted such a subscribe and then lost records from the start of the history, or delivered nothing. Use 0.11.1 or later with Felix 0.8.
+
 ## [0.11.0] - 2026-12-13
 
 ### Changed
